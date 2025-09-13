@@ -1,6 +1,6 @@
 # Nekkrobox Engine
 
-I offered MutantLeg to port this to Linux and he said I could just have it.
+I offered MutantLeg to port his engine to Linux and he said I could just have it.
 
 # License:
 
