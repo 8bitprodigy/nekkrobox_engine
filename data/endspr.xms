@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<texture width="512" height="512" name="endspr.png">
+  <image  x="1" y="259" width="176" height="200" name="endfunnel" offx="0" offy="0" ow="176" oh="200" />
+  <image  x="228" y="259" width="237" height="154" name="endhat" offx="0" offy="0" ow="237" oh="154" />
+  <image  x="1" y="1" width="225" height="256" name="endman1" offx="0" offy="0" ow="225" oh="256" />
+  <image  x="228" y="1" width="225" height="256" name="endman2" offx="0" offy="0" ow="225" oh="256" />
+</texture>

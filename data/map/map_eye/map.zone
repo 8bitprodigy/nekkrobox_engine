@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vecsurf> 
+ <zone name="zone_1" spec="actor"  type="start"     skill="255"  cx="0.00" cy="96.00" cz="256.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_2" spec="light"  type="spot"     rc="1.00" gc="1.00" bc="1.00"  rad="1024.00"  cx="0.00" cy="384.00" cz="0.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_3" spec="actor"  type="eye"     dtag="3"  skill="255"  cx="-32.00" cy="128.00" cz="-512.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000398" /> 
+ <zone name="zone_4" spec="actor"  type="eye"     dtag="3"  skill="255"  cx="480.00" cy="128.00" cz="-160.00"  qx="0.000000" qy="-0.707388" qz="0.000000" qw="-0.706825" /> 
+ <zone name="zone_5" spec="actor"  type="eye"     dtag="3"  skill="255"  cx="-512.00" cy="224.00" cz="-192.00"  qx="0.000000" qy="-0.706825" qz="0.000000" qw="0.707388" /> 
+ <zone name="zone_6" spec="actor"  type="eye"     dtag="3"  skill="255"  cx="-256.00" cy="384.00" cz="-512.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000398" /> 
+ <zone name="zone_7" spec="actor"  type="eye"     dtag="3"  skill="255"  cx="320.00" cy="224.00" cz="-512.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000398" /> 
+ <zone name="zone_8" spec="actor"  type="bulletbox"     skill="255"  cx="-320.00" cy="1.00" cz="352.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_9" spec="actor"  type="bulletbox"     skill="255"  cx="-320.00" cy="1.00" cz="-224.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_10" spec="actor"  type="outofbulletbox"     skill="255"  cx="352.00" cy="1.00" cz="160.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_11" spec="actor"  type="trigcounter"     tag="3"  skill="255"  value="5"  cx="-224.00" cy="151.56" cz="32.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+</vecsurf> 

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vecanim >
+  
+<!--
+ setAnim("climb", "tmclimb1,tmclimb2");
+-->
+ 
+  
+  <qanim name="explo"  num="16" speed="0.25" />
+
+ 
+</vecanim>

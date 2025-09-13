@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<texture width="1024" height="1024" name="spr8.png">
+  <image  x="8" y="172" width="121" height="121" name="heart" offx="4" offy="4" ow="128" oh="128" />
+  <image  x="150" y="8" width="128" height="128" name="lensa" offx="0" offy="0" ow="128" oh="128" />
+  <image  x="294" y="8" width="128" height="128" name="lenstart" offx="0" offy="0" ow="128" oh="128" />
+  <image  x="438" y="8" width="128" height="128" name="lensx" offx="0" offy="0" ow="128" oh="128" />
+  <image  x="8" y="8" width="126" height="148" name="loveman" offx="1" offy="0" ow="128" oh="150" />
+  <image  x="150" y="152" width="128" height="128" name="machmuzz" offx="0" offy="0" ow="128" oh="128" />
+  <image  x="150" y="296" width="128" height="128" name="mlens" offx="0" offy="0" ow="128" oh="128" />
+  <image  x="8" y="309" width="64" height="64" name="muzzle" offx="0" offy="0" ow="64" oh="64" />
+  <image  x="150" y="440" width="128" height="128" name="shotgmuzz" offx="0" offy="0" ow="128" oh="128" />
+  <image  x="294" y="152" width="128" height="128" name="warp" offx="0" offy="0" ow="128" oh="128" />
+  <image  x="438" y="152" width="128" height="128" name="widelens" offx="0" offy="0" ow="128" oh="128" />
+  <image  x="294" y="296" width="128" height="128" name="zflare" offx="0" offy="0" ow="128" oh="128" />
+</texture>

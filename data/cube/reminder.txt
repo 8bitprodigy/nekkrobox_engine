@@ -1,0 +1,15 @@
+
+
+skybox 
+
+for cubemap
+ up and down
+ needs to rotated 180
+  (90 x twice)
+  manually
+  
+ to be aligned properly
+ 
+ (todo -- fix in skybox exporter script)
+ 
+

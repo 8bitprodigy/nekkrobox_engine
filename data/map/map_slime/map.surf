@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<vecsurf>
+  <mesh skin="tile13" spec="none"  start="0" num="6"  x0="-512.00" y0="-448.00" z0="-2560.00"  x1="512.00" y1="0.00" z1="512.00"  />
+  <mesh skin="tile17" spec="none"  start="6" num="22"  x0="-512.00" y0="-448.00" z0="-2560.00"  x1="512.00" y1="512.00" z1="512.00"  />
+  <mesh skin="tile13" spec="semi"  start="28" num="16"  x0="-512.00" y0="-448.00" z0="-2560.00"  x1="512.00" y1="512.00" z1="512.00"  />
+</vecsurf>

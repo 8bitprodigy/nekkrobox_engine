@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<texture width="1024" height="1024" name="biterend.png">
+  <image  x="238" y="3" width="114" height="224" name="biterend0" offx="61" offy="13" ow="256" oh="256" />
+  <image  x="121" y="243" width="111" height="230" name="biterend1" offx="68" offy="15" ow="256" oh="256" />
+  <image  x="238" y="467" width="109" height="234" name="biterend10" offx="79" offy="21" ow="256" oh="256" />
+  <image  x="3" y="3" width="112" height="234" name="biterend11" offx="75" offy="19" ow="256" oh="256" />
+  <image  x="3" y="243" width="112" height="233" name="biterend12" offx="71" offy="16" ow="256" oh="256" />
+  <image  x="238" y="233" width="112" height="228" name="biterend13" offx="66" offy="14" ow="256" oh="256" />
+  <image  x="121" y="3" width="111" height="234" name="biterend2" offx="74" offy="18" ow="256" oh="256" />
+  <image  x="356" y="233" width="109" height="234" name="biterend3" offx="79" offy="21" ow="256" oh="256" />
+  <image  x="471" y="233" width="105" height="233" name="biterend4" offx="83" offy="20" ow="256" oh="256" />
+  <image  x="356" y="473" width="104" height="227" name="biterend5" offx="88" offy="20" ow="256" oh="256" />
+  <image  x="3" y="482" width="109" height="219" name="biterend6" offx="88" offy="21" ow="256" oh="256" />
+  <image  x="358" y="3" width="113" height="216" name="biterend7" offx="87" offy="21" ow="256" oh="256" />
+  <image  x="477" y="3" width="104" height="223" name="biterend8" offx="91" offy="20" ow="256" oh="256" />
+  <image  x="582" y="233" width="105" height="232" name="biterend9" offx="85" offy="20" ow="256" oh="256" />
+</texture>

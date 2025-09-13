@@ -1,0 +1,22 @@
+rem precache models frequently used 
+rem for those who got crappy hdd like mine 
+
+rem guns 
+PERMOBJ "pistol" 1.0
+PERMOBJ "dualpistol" 1.0 
+ SHARESKIN "pistol" "dualpistol"
+PERMOBJ "mshotgun" 1.0
+PERMOBJ "launcher" 1.0
+
+rem pickups 
+PERMOBJ "pickup_pistol" 1.0
+
+  
+  
+rem enemies
+PERMOBJ "roachwing" 1.0
+PERMOBJ "xbugman" 1.0
+PERMOBJ "xakimbo" 1.0
+ PERMOBJ "xakimbo_gun" 1.0 
+  SHARESKIN "pistol" "xakimbo_gun" 
+PERMOBJ "xroachskin" 1.0

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vecsurf> 
+ <zone name="zone_0" spec="actor"  type=""   link="none" skin="none"  cx="-48.00" cy="384.00" cz="0.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_1" spec="actor"  type="start"   link="none" skin="none"  cx="-16.00" cy="96.00" cz="544.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+</vecsurf> 

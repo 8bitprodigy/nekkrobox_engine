@@ -1,0 +1,34 @@
+
+Build 631 
+
+- config load fix 
+- included editor
+
+Build 628 
+
+- windowing fixes 
+
+Build 627 
+
+- frame skipping fixes 
+- removed old vsync 
+
+
+V1.03 - 2003 update - Build 622
+
+- should work on win10 
+- faster pistol fire 
+- use raw mouse input if available
+
+
+V1.02 - Build 618
+
+- found a bug where you might get stuck underwater 
+- slime no longer care if they shoot each other in the back 
+
+V1.01
+
+- chutulu message was not saved properly 
+- only play watersplash after falling in water 
+- made windowed menu option clearer
+- minor level fixes

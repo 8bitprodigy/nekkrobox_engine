@@ -1,0 +1,27 @@
+
+ADDMESH tree
+ADDMESH cratebox
+
+ADDACT biter
+ADDACT slime
+ADDACT baci
+
+ADDACT eye
+ADDACT boss
+
+
+rem todo ADDITEM 
+ADDACT bulletbox
+ADDACT bottle
+
+ADDACT barrel
+
+ADDACT phone
+
+ADDACT outofbulletbox
+
+ADDACT quakegen
+
+rem add as a mover instead
+rem ADDACTDECO tree
+

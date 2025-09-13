@@ -1,0 +1,28 @@
+
+
+
+
+y collision is still weird on rotated movers 
+  (at least it doesnt go thru the mover now)
+ 
+    see  map_boulderror  for testing 
+    
+     for not its good enough
+
+
+
+show numbers when swapping guns 
+
+
+y monsters to see through nobul  surfaces 
+
+y replace monster handblock with new fixed handblock
+
+y swap guns with numbers
+
+y  make out.png font loaded from c header 
+
+y set gun color from  lightmap 
+
+y new hud font  
+ 

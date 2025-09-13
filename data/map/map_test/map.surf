@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<vecsurf>
+  <mesh skin="tile11" spec="none"  start="0" num="2"  x0="-512.00" y0="0.00" z0="-512.00"  x1="512.00" y1="0.00" z1="512.00"  />
+  <mesh skin="tile16" spec="none"  start="2" num="8"  x0="-512.00" y0="0.00" z0="-512.00"  x1="512.00" y1="512.00" z1="512.00"  />
+  <mesh skin="tile17" spec="none"  start="10" num="2"  x0="-512.00" y0="512.00" z0="-512.00"  x1="512.00" y1="512.00" z1="512.00"  />
+  <mesh skin="tile15" spec="none"  start="12" num="8"  x0="-192.00" y0="0.00" z0="-256.00"  x1="0.00" y1="64.00" z1="-128.00"  />
+  <mesh skin="tile86" spec="none"  start="20" num="2"  x0="-192.00" y0="0.00" z0="-256.00"  x1="0.00" y1="64.00" z1="-128.00"  />
+  <mesh skin="tile05" spec="none"  start="22" num="2"  x0="-384.00" y0="0.00" z0="0.00"  x1="-192.00" y1="320.00" z1="0.00"  />
+  <mesh skin="tile10" spec="none"  start="24" num="2"  x0="-384.00" y0="0.00" z0="192.00"  x1="-192.00" y1="320.00" z1="192.00"  />
+  <mesh skin="tile11" spec="none"  start="26" num="2"  x0="-192.00" y0="0.00" z0="0.00"  x1="-192.00" y1="320.00" z1="192.00"  />
+  <mesh skin="tile13" spec="none"  start="28" num="4"  x0="-384.00" y0="0.00" z0="0.00"  x1="-192.00" y1="320.00" z1="192.00"  />
+  <mesh skin="tile03" spec="none"  start="32" num="8"  x0="-128.00" y0="0.00" z0="-512.00"  x1="512.00" y1="256.00" z1="-384.00"  />
+  <mesh skin="tile30" spec="none"  start="40" num="8"  x0="-512.00" y0="0.00" z0="-256.00"  x1="-384.00" y1="320.00" z1="-128.00"  />
+  <mesh skin="tile30" spec="none"  start="48" num="8"  x0="448.00" y0="0.00" z0="0.00"  x1="512.00" y1="64.00" z1="384.00"  />
+  <mesh skin="tile30" spec="none"  start="56" num="8"  x0="448.00" y0="0.00" z0="384.00"  x1="512.00" y1="448.00" z1="448.00"  />
+  <mesh skin="tile30" spec="none"  start="64" num="8"  x0="-128.00" y0="0.00" z0="0.00"  x1="448.00" y1="64.00" z1="64.00"  />
+  <mesh skin="tile32" spec="none"  start="72" num="4"  x0="-1472.00" y0="0.00" z0="-2176.00"  x1="512.00" y1="448.00" z1="-832.00"  />
+  <mesh skin="tile33" spec="none"  start="76" num="8"  x0="-1472.00" y0="0.00" z0="-2176.00"  x1="512.00" y1="448.00" z1="-832.00"  />
+  <mesh skin="tile31" spec="none"  start="84" num="12"  x0="-512.00" y0="4.29" z0="-1389.70"  x1="0.00" y1="315.71" z1="-914.30"  />
+  <mesh skin="tile13" spec="semi"  start="96" num="10"  x0="-512.00" y0="0.00" z0="-512.00"  x1="512.00" y1="512.00" z1="512.00"  />
+  <mesh skin="tile17" spec="semi"  start="106" num="8"  x0="-512.00" y0="0.00" z0="-512.00"  x1="512.00" y1="512.00" z1="512.00"  />
+</vecsurf>

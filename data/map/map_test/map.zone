@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vecsurf> 
+ <zone name="zone_1" spec="actor"  type="start"     skill="255"  cx="0.00" cy="96.00" cz="256.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_2" spec="light"  type="spot"     rc="1.00" gc="1.00" bc="1.00"  rad="1024.00"  cx="0.00" cy="384.00" cz="0.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_006" spec="mover"  type="decowood"     skin="tree_skin"  cx="320.00" cy="0.00" cz="-128.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_007" spec="mover"  type="decowood"     skin="tree_skin"  cx="-320.00" cy="0.00" cz="-320.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_008" spec="mover"  type="decowood"     skin="cratebox_skin"  cx="128.00" cy="0.00" cz="-320.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_13" spec="actor"  type="phone"     skill="255"  cx="-352.00" cy="1.60" cz="352.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_14" spec="actor"  type="phone"     skill="255"  cx="128.00" cy="1.60" cz="-192.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_15" spec="actor"  type="phone"     skill="255"  cx="480.00" cy="1.60" cz="-192.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_16" spec="actor"  type="phone"     skill="255"  cx="352.00" cy="1.60" cz="416.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_17" spec="actor"  type="phone"     skill="255"  cx="480.00" cy="65.60" cz="224.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_18" spec="actor"  type="bulletbox"     skill="255"  cx="-128.00" cy="1.00" cz="96.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_19" spec="actor"  type="barrel"     skill="255"  cx="224.00" cy="1.00" cz="128.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_20" spec="actor"  type="barrel"     skill="255"  cx="-96.00" cy="65.00" cz="-192.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_23" spec="light"  type="spot"     rc="1.00" gc="1.00" bc="1.00"  rad="1856.00"  cx="-416.00" cy="218.65" cz="-1600.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_24" spec="actor"  type="barrel"     skill="255"  cx="-832.00" cy="1.00" cz="-1536.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_25" spec="actor"  type="barrel"     skill="255"  cx="-416.00" cy="1.00" cz="-1856.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_26" spec="actor"  type="barrel"     skill="255"  cx="-640.00" cy="1.00" cz="-2016.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_27" spec="actor"  type="bulletbox"     skill="255"  cx="-64.00" cy="1.00" cz="-1952.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_28" spec="actor"  type="biter"     skill="255"  cx="-1184.00" cy="8.00" cz="-1568.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_29" spec="actor"  type="biter"     skill="255"  cx="-1312.00" cy="8.00" cz="-2016.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_30" spec="actor"  type="biter"     skill="255"  cx="-928.00" cy="8.00" cz="-1152.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+</vecsurf> 

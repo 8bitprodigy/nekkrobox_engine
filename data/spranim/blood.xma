@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<vecanim>
+
+<!--
+	<animquick  animname="flamea" frames="flame00,flame01,flame02,flame03,flame04,flame05,flame06,flame07,flame08,flame09,flame10,flame11,flame12,flame13,flame14,flame15,flame16,flame17,flame18"	
+speed ="0.5" repeat="1" />
+
+	<animquick  animname="smokea" frames="smoke00,smoke01,smoke02,smoke03,smoke04,smoke05,smoke06,smoke07,smoke08,smoke09,smoke10,smoke11,smoke12"
+	speed ="0.2" repeat="1" />
+	-->
+  
+    <qanim name="blood"  num="13" speed="0.5" />
+    
+
+	
+</vecanim>
+

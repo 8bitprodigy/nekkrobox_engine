@@ -1,0 +1,9 @@
+0 :: body 
+1 :: lhbackupperleg 
+2 :: rhfrontupperleg 
+3 :: lhfrontupperleg 
+4 :: rhbackupperleg 
+5 :: lhfrontlowerleg 
+6 :: rhfrontlowerleg 
+7 :: rhbacklowerleg 
+8 :: lhbacklowerleg 

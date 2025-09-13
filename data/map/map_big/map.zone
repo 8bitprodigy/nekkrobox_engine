@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vecsurf> 
+ <zone name="zone_12" spec="light"  type="dir"     rc="0.18" gc="0.85" bc="0.56"  rad="7000.00"  cx="-1135.99" cy="3301.70" cz="-1669.34"  qx="-0.592889" qy="-0.385348" qz="-0.592858" qw="0.385369" /> 
+ <zone name="zone_13" spec="actor"  type="barrel"     skill="255"  cx="-2733.28" cy="385.00" cz="72.00"  qx="0.000000" qy="-0.707088" qz="0.000000" qw="0.707126" /> 
+ <zone name="zone_34" spec="light"  type="spot"     rc="0.17" gc="0.45" bc="0.05"  rad="1856.00"  cx="-1344.00" cy="960.00" cz="-4032.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000398" /> 
+ <zone name="zone_35" spec="light"  type="spot"     rc="0.17" gc="0.45" bc="0.05"  rad="1856.00"  cx="-704.00" cy="960.00" cz="-4032.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000398" /> 
+ <zone name="zone_36" spec="light"  type="spot"     rc="0.17" gc="0.45" bc="0.05"  rad="1856.00"  cx="-256.00" cy="960.00" cz="-4032.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000398" /> 
+ <zone name="zone_37" spec="light"  type="spot"     rc="0.17" gc="0.45" bc="0.05"  rad="1856.00"  cx="160.00" cy="960.00" cz="-4032.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000398" /> 
+ <zone name="zone_38" spec="actor"  type="slime"     skill="255"  cx="-1344.00" cy="512.00" cz="-3872.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_39" spec="actor"  type="slime"     skill="255"  cx="-416.00" cy="512.00" cz="-3840.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_44" spec="actor"  type="phone"     dtag="100"  skill="255"  value="100"  cx="3168.00" cy="-958.40" cz="-1408.00"  qx="0.000000" qy="-0.707090" qz="0.000000" qw="0.707123" /> 
+ <zone name="mover_045" spec="mover"  type="trigdoorstay"     skin="tile08"  tag="105"  speed="0.50"  cx="7456.00" cy="-2688.00" cz="-1280.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_46" spec="actor"  type="phone"     dtag="105"  skill="255"  value="105"  cx="6560.00" cy="-2814.40" cz="-1344.00"  qx="0.000000" qy="-0.707090" qz="0.000000" qw="0.707123" /> 
+ <zone name="mover_047" spec="mover"  type="trigdoorstay"     skin="tile08"  tag="105"  cx="6742.00" cy="-2688.00" cz="-1345.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_048" spec="mover"  type="trigdoorstay"     skin="tile08"  tag="103"  cx="6441.00" cy="-2688.00" cz="-1345.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_49" spec="actor"  type="phone"     dtag="110"  skill="255"  value="110"  cx="9472.00" cy="-2814.40" cz="-320.00"  qx="0.000000" qy="-0.707090" qz="0.000000" qw="0.707123" /> 
+ <zone name="mover_050" spec="mover"  type="trigdoorstay"     skin="tile30"  tag="110"  cx="9824.00" cy="-2689.00" cz="-448.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_051" spec="mover"  type="trigdoorstay"     skin="tile30"  tag="110"  cx="9824.00" cy="-2689.00" cz="-192.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_57" spec="actor"  type="outofbulletbox"     skill="255"  cx="6080.00" cy="-2752.00" cz="-704.00"  qx="0.000000" qy="-0.707090" qz="0.000000" qw="0.707123" /> 
+ <zone name="zone_58" spec="actor"  type="trigcounter"     tag="3000"  dtag="103"  skill="255"  cx="6304.00" cy="-2792.44" cz="-1536.00"  qx="0.000000" qy="-0.707090" qz="0.000000" qw="0.707123" /> 
+ <zone name="zone_59" spec="actor"  type="eye"     dtag="3000"  skill="255"  cx="6683.00" cy="-2624.00" cz="-1593.00"  qx="0.000000" qy="0.000398" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_60" spec="actor"  type="eye"     dtag="3000"  skill="255"  cx="6405.00" cy="-2368.00" cz="-1163.00"  qx="0.000000" qy="-0.707388" qz="0.000000" qw="-0.706825" /> 
+ <zone name="zone_61" spec="actor"  type="eye"     dtag="3000"  skill="255"  cx="6405.00" cy="-2368.00" cz="-1547.00"  qx="0.000000" qy="-0.707388" qz="0.000000" qw="-0.706825" /> 
+ <zone name="zone_62" spec="actor"  type="eye"     dtag="3000"  skill="255"  cx="6784.00" cy="-2368.00" cz="-1152.00"  qx="0.000000" qy="-0.706825" qz="0.000000" qw="0.707388" /> 
+ <zone name="zone_63" spec="actor"  type="eye"     dtag="3000"  skill="255"  cx="6784.00" cy="-2368.00" cz="-1536.00"  qx="0.000000" qy="-0.706825" qz="0.000000" qw="0.707388" /> 
+ <zone name="zone_64" spec="actor"  type="eye"     dtag="3000"  skill="255"  cx="6656.00" cy="-2528.00" cz="-1088.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000398" /> 
+ <zone name="zone_65" spec="actor"  type="eye"     dtag="3000"  skill="255"  cx="6496.00" cy="-2656.00" cz="-1088.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000398" /> 
+ <zone name="zone_66" spec="actor"  type="eye"     dtag="3000"  skill="255"  cx="7069.00" cy="-2432.00" cz="-2229.00"  qx="0.000000" qy="-0.973340" qz="0.000000" qw="-0.229365" /> 
+ <zone name="zone_67" spec="actor"  type="eye"     dtag="3000"  skill="255"  cx="7347.00" cy="-2400.00" cz="-1534.00"  qx="0.000000" qy="-0.707388" qz="0.000000" qw="-0.706825" /> 
+ <zone name="zone_68" spec="actor"  type="eye"     dtag="3000"  skill="255"  cx="6784.00" cy="-2656.00" cz="-1536.00"  qx="0.000000" qy="-0.706825" qz="0.000000" qw="0.707388" /> 
+ <zone name="zone_69" spec="actor"  type="bulletbox"     skill="255"  cx="3680.00" cy="-1727.00" cz="-1504.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_70" spec="actor"  type="bulletbox"     skill="255"  cx="3776.00" cy="-1727.00" cz="-1440.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_71" spec="actor"  type="bulletbox"     skill="255"  cx="3744.00" cy="-1727.00" cz="-1344.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_72" spec="actor"  type="bulletbox"     skill="255"  cx="3616.00" cy="-1727.00" cz="-1376.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_73" spec="actor"  type="barrel"     skill="255"  cx="3392.00" cy="-1727.00" cz="-1472.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_74" spec="actor"  type="barrel"     skill="255"  cx="6784.00" cy="-2815.00" cz="-576.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_75" spec="actor"  type="barrel"     skill="255"  cx="6656.00" cy="-2815.00" cz="-640.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_76" spec="actor"  type="barrel"     skill="255"  cx="6880.00" cy="-2815.00" cz="-2144.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_77" spec="actor"  type="barrel"     skill="255"  cx="6336.00" cy="-2815.00" cz="-2048.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_78" spec="light"  type="spot"     rc="0.60" gc="0.85" bc="0.18"  rad="900.00"  cx="6080.00" cy="-2330.34" cz="-1632.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_79" spec="light"  type="spot"     rc="0.65" gc="0.34" bc="0.83"  rad="1000.00"  cx="6240.00" cy="-2202.34" cz="-896.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_80" spec="light"  type="spot"     rc="0.18" gc="0.33" bc="0.85"  rad="1000.00"  cx="7040.00" cy="-2202.34" cz="-1600.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_81" spec="light"  type="spot"     rc="0.70" gc="0.21" bc="0.04"  rad="3392.00"  cx="8352.00" cy="-2752.00" cz="-1312.00"  qx="0.000000" qy="-0.707388" qz="0.000000" qw="-0.706825" /> 
+ <zone name="zone_82" spec="light"  type="spot"     rc="0.18" gc="0.73" bc="0.85"  rad="3392.00"  cx="8512.00" cy="-2656.00" cz="-320.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000398" /> 
+ <zone name="zone_83" spec="light"  type="spot"     rc="0.29" gc="0.79" bc="0.09"  rad="3392.00"  cx="4064.00" cy="-2277.35" cz="-1440.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_84" spec="light"  type="dir"     rc="0.18" gc="0.85" bc="0.56"  rad="3392.00"  cx="9536.00" cy="228.70" cz="-416.00"  qx="-0.706825" qy="0.000000" qz="0.000000" qw="0.707388" /> 
+ <zone name="zone_85" spec="light"  type="spot"     rc="0.35" gc="0.34" bc="0.83"  rad="832.00"  cx="3488.00" cy="-1573.35" cz="-1408.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_86" spec="light"  type="spot"     rc="0.52" gc="0.39" bc="0.21"  rad="832.00"  cx="2432.00" cy="-800.00" cz="-1728.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000398" /> 
+ <zone name="zone_87" spec="light"  type="spot"     rc="0.52" gc="0.39" bc="0.21"  rad="832.00"  cx="3168.00" cy="-832.00" cz="-1536.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000398" /> 
+ <zone name="zone_88" spec="light"  type="spot"     rc="0.52" gc="0.39" bc="0.21"  rad="832.00"  cx="1792.00" cy="-800.00" cz="-1504.00"  qx="0.000000" qy="0.000398" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_089" spec="mover"  type="trigdoorstay"     skin="tile12"  tag="100"  cx="3456.00" cy="-1088.00" cz="-1408.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_90" spec="zone"  type="trig"     dtag="999"  cx="10720.00" cy="-2656.00" cz="-352.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000"  x0="10176.00" y0="-2944.00" z0="-1088.00"  x1="11264.00" y1="-2368.00" z1="384.00" /> 
+ <zone name="zone_92" spec="actor"  type="phone"     dtag="10"  skill="255"  cx="64.00" cy="-510.40" cz="6304.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_093" spec="mover"  type="trigdoorstay"     skin="tile03"  tag="10"  cx="64.00" cy="-384.00" cz="6176.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_105" spec="actor"  type="barrel"     skill="255"  cx="-392.00" cy="-511.00" cz="6792.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_108" spec="actor"  type="bulletbox"     skill="255"  cx="352.00" cy="-127.00" cz="7152.00"  qx="0.000000" qy="-0.707090" qz="0.000000" qw="0.707123" /> 
+ <zone name="zone_109" spec="light"  type="spot"     rc="0.71" gc="0.71" bc="0.71"  rad="2112.00"  cx="24.00" cy="106.65" cz="7000.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_110" spec="light"  type="spot"     rc="0.52" gc="0.83" bc="0.34"  rad="832.00"  cx="-48.00" cy="-368.00" cz="5720.00"  qx="0.000000" qy="-0.706825" qz="0.000000" qw="0.707388" /> 
+ <zone name="zone_111" spec="light"  type="spot"     rc="0.52" gc="0.83" bc="0.34"  rad="832.00"  cx="80.00" cy="-368.00" cz="5240.00"  qx="0.000000" qy="-0.706825" qz="0.000000" qw="0.707388" /> 
+ <zone name="zone_140" spec="actor"  type="start"     skill="255"  cx="80.00" cy="-415.00" cz="7232.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_141" spec="mover"  type="trigdoorstay"     skin="tile30"  tag="20"  cx="128.00" cy="127.00" cz="2208.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_142" spec="mover"  type="trigdoorstay"     skin="tile30"  tag="20"  cx="256.00" cy="127.00" cz="2208.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000053" /> 
+ <zone name="zone_144" spec="actor"  type="bulletbox"     skill="255"  cx="512.00" cy="-255.00" cz="4016.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_145" spec="actor"  type="bulletbox"     skill="255"  cx="448.00" cy="-255.00" cz="3936.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_146" spec="actor"  type="phone"     dtag="20"  skill="255"  cx="256.00" cy="769.60" cz="3808.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_150" spec="mover"  type="vator"     skin="tile30"  cx="-640.00" cy="-178.00" cz="2688.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_151" spec="mover"  type="destpathvator_trig"     skin="tile01"  tag="13"  cx="992.00" cy="927.00" cz="3680.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_152" spec="actor"  type="slime"     skill="255"  cx="1152.00" cy="705.00" cz="3840.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_153" spec="actor"  type="slime"     skill="255"  cx="1152.00" cy="705.00" cz="3488.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_154" spec="actor"  type="biter"     skill="255"  cx="208.00" cy="8.00" cz="896.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000053" /> 
+ <zone name="zone_159" spec="actor"  type="barrel"     skill="255"  cx="-992.00" cy="1.00" cz="2432.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_160" spec="actor"  type="barrel"     skill="255"  cx="-992.00" cy="1.00" cz="2528.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_161" spec="actor"  type="barrel"     skill="255"  cx="-992.00" cy="129.00" cz="2464.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_167" spec="light"  type="spot"     rc="0.34" gc="0.62" bc="0.83"  rad="1856.00"  cx="1152.00" cy="1061.66" cz="3744.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_173" spec="zone"  type="trig"     dtag="13"  cx="-176.00" cy="895.00" cz="3520.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000"  x0="-448.00" y0="671.00" z0="3360.00"  x1="960.00" y1="1119.00" z1="3680.00" /> 
+ <zone name="mover_189" spec="mover"  type="destpathvator_trig"     skin="tile03"  tag="23"  speed="2.00"  cx="192.00" cy="-1.00" cz="1312.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_190" spec="zone"  type="trig"     dtag="23"  cx="168.00" cy="143.00" cz="1368.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000"  x0="-32.00" y0="-1.00" z0="1280.00"  x1="368.00" y1="287.00" z1="1456.00" /> 
+ <zone name="zone_191" spec="light"  type="spot"     rc="0.35" gc="0.34" bc="0.83"  rad="832.00"  cx="184.00" cy="281.65" cz="1752.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_193" spec="actor"  type="barrel"     skill="255"  cx="384.00" cy="0.00" cz="1544.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_211" spec="mover"  type="destpathvator_trig"     skin="meschess"  tag="500"  extra="_nodecal"  cx="-7840.00" cy="544.00" cz="32.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_212" spec="actor"  type="phone"     dtag="500"  skill="255"  value="300"  cx="-7470.00" cy="-305.40" cz="-1889.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_213" spec="light"  type="spot"     rc="0.58" gc="0.49" bc="0.83"  rad="2112.00"  cx="-4672.00" cy="229.66" cz="-96.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_214" spec="light"  type="spot"     rc="0.58" gc="0.49" bc="0.83"  rad="2112.00"  cx="-6272.00" cy="229.66" cz="0.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_215" spec="light"  type="spot"     rc="0.85" gc="0.70" bc="0.18"  rad="2112.00"  cx="-7296.00" cy="229.66" cz="-1440.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_216" spec="light"  type="spot"     rc="0.35" gc="0.34" bc="0.83"  rad="2112.00"  cx="-7328.00" cy="229.66" cz="-448.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_217" spec="actor"  type="biter"     tag="500"  skill="255"  cx="-8352.00" cy="586.27" cz="-128.00"  qx="0.000000" qy="0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_218" spec="actor"  type="biter"     tag="500"  skill="255"  cx="-8416.00" cy="606.58" cz="128.00"  qx="0.000000" qy="0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_219" spec="actor"  type="biter"     tag="500"  skill="255"  cx="-8384.00" cy="587.44" cz="288.00"  qx="0.000000" qy="0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_220" spec="actor"  type="biter"     tag="500"  skill="255"  cx="-8256.00" cy="549.07" cz="96.00"  qx="0.000000" qy="0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_221" spec="actor"  type="biter"     tag="500"  skill="255"  cx="-8192.00" cy="513.94" cz="-128.00"  qx="0.000000" qy="0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_222" spec="actor"  type="biter"     tag="500"  skill="255"  cx="-8192.00" cy="522.23" cz="256.00"  qx="0.000000" qy="0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_223" spec="actor"  type="biter"     tag="500"  skill="255"  cx="-8096.00" cy="483.80" cz="96.00"  qx="0.000000" qy="0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_224" spec="actor"  type="biter"     tag="500"  skill="255"  cx="-8000.00" cy="440.23" cz="-128.00"  qx="0.000000" qy="0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_225" spec="actor"  type="biter"     tag="500"  skill="255"  cx="-8032.00" cy="452.18" cz="224.00"  qx="0.000000" qy="0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="mover_226" spec="mover"  type="destpathvator_trig"     skin="meschess"  tag="500"  speed="0.50"  extra="_nodecal"  cx="-9536.00" cy="802.00" cz="-64.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_227" spec="actor"  type="biter"     tag="500"  skill="255"  cx="-9152.00" cy="617.06" cz="-224.00"  qx="0.000000" qy="0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_228" spec="actor"  type="biter"     tag="500"  skill="255"  cx="-8992.00" cy="584.55" cz="-192.00"  qx="0.000000" qy="0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_229" spec="actor"  type="biter"     tag="500"  skill="255"  cx="-8768.00" cy="544.31" cz="-224.00"  qx="0.000000" qy="0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_230" spec="actor"  type="biter"     tag="500"  skill="255"  cx="-8544.00" cy="494.72" cz="-160.00"  qx="0.000000" qy="0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_231" spec="actor"  type="biter"     tag="500"  skill="255"  cx="-8544.00" cy="496.43" cz="64.00"  qx="0.000000" qy="0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_232" spec="actor"  type="biter"     tag="500"  skill="255"  cx="-8736.00" cy="533.28" cz="128.00"  qx="0.000000" qy="0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_233" spec="actor"  type="biter"     tag="500"  skill="255"  cx="-8928.00" cy="572.02" cz="32.00"  qx="0.000000" qy="0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_234" spec="actor"  type="biter"     tag="500"  skill="255"  cx="-8960.00" cy="581.29" cz="224.00"  qx="0.000000" qy="0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_235" spec="actor"  type="biter"     tag="500"  skill="255"  cx="-9152.00" cy="622.13" cz="0.00"  qx="0.000000" qy="0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_236" spec="actor"  type="biter"     tag="500"  skill="255"  cx="-9216.00" cy="632.29" cz="128.00"  qx="0.000000" qy="0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_237" spec="actor"  type="biter"     tag="500"  skill="255"  cx="-8640.00" cy="516.66" cz="256.00"  qx="0.000000" qy="0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="mover_238" spec="mover"  type="pathvator_backforth"     skin="tile08"  tag="500"  cx="-5312.00" cy="-33.00" cz="-128.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_239" spec="mover"  type="pathvator_backforth"     skin="tile08"  tag="500"  cx="-4224.00" cy="-33.00" cz="-128.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_245" spec="mover"  type="deco"     skin="tile16"  tag="510"  hp="10000"  armor="10000"  cx="-3766.00" cy="128.00" cz="0.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_253" spec="mover"  type="deco"     skin="tile03"  tag="500"  hp="5000"  armor="5000"  cx="-3168.00" cy="160.00" cz="352.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_254" spec="actor"  type="trigcounter"     tag="511"  dtag="510"  skill="255"  value="5"  cx="-3648.00" cy="23.56" cz="32.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_255" spec="actor"  type="eye"     dtag="511"  skill="255"  cx="-3712.00" cy="352.00" cz="64.00"  qx="0.000000" qy="-0.706825" qz="0.000000" qw="0.707388" /> 
+ <zone name="zone_256" spec="actor"  type="eye"     dtag="511"  skill="255"  cx="-3712.00" cy="160.00" cz="192.00"  qx="0.000000" qy="-0.706825" qz="0.000000" qw="0.707388" /> 
+ <zone name="zone_257" spec="actor"  type="eye"     dtag="511"  skill="255"  cx="-3744.00" cy="128.00" cz="-32.00"  qx="0.000000" qy="-0.706825" qz="0.000000" qw="0.707388" /> 
+ <zone name="zone_258" spec="actor"  type="eye"     dtag="511"  skill="255"  cx="-3456.00" cy="288.00" cz="480.00"  qx="0.000000" qy="0.000398" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_259" spec="actor"  type="eye"     dtag="511"  skill="255"  cx="-3218.00" cy="160.00" cz="-253.00"  qx="0.000000" qy="-0.707388" qz="0.000000" qw="-0.706825" /> 
+ <zone name="zone_260" spec="actor"  type="slime"     skill="255"  cx="-1962.00" cy="385.00" cz="-960.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_261" spec="actor"  type="slime"     skill="255"  cx="-2688.00" cy="385.00" cz="-224.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_262" spec="actor"  type="slime"     skill="255"  cx="-2816.00" cy="385.00" cz="-1824.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_263" spec="actor"  type="slime"     skill="255"  cx="-736.00" cy="1.00" cz="1088.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_264" spec="actor"  type="slime"     skill="255"  cx="-736.00" cy="1.00" cz="832.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_265" spec="actor"  type="bottle"     skill="255"  cx="0.00" cy="0.32" cz="1728.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_266" spec="actor"  type="barrel"     skill="255"  cx="-128.00" cy="1.00" cz="3840.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_267" spec="actor"  type="barrel"     skill="255"  cx="-64.00" cy="1.00" cz="3744.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_268" spec="actor"  type="outofbulletbox"     skill="255"  cx="192.00" cy="1.00" cz="2624.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_269" spec="actor"  type="outofbulletbox"     skill="255"  cx="-2720.00" cy="384.00" cz="-960.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_270" spec="actor"  type="outofbulletbox"     skill="255"  cx="-7072.00" cy="-511.00" cz="-1888.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_271" spec="actor"  type="barrel"     skill="255"  cx="-6624.00" cy="0.00" cz="-416.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_272" spec="actor"  type="barrel"     skill="255"  cx="-6528.00" cy="-0.00" cz="-320.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_273" spec="actor"  type="barrel"     skill="255"  cx="-4032.00" cy="1.00" cz="128.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_274" spec="actor"  type="barrel"     skill="255"  cx="-3936.00" cy="1.00" cz="-160.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_277" spec="mover"  type="decowood"     skin="tree_skin"  cx="-5632.00" cy="-512.00" cz="256.00"  qx="0.000000" qy="-0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="mover_278" spec="mover"  type="decowood"     skin="tree_skin"  cx="-4544.00" cy="-512.00" cz="-128.00"  qx="0.000000" qy="-0.707090" qz="0.000000" qw="0.707123" /> 
+ <zone name="mover_279" spec="mover"  type="decowood"     skin="tree_skin"  cx="-7296.00" cy="-512.00" cz="-320.00"  qx="0.000000" qy="-0.923866" qz="0.000000" qw="0.382715" /> 
+ <zone name="mover_280" spec="mover"  type="decowood"     skin="tree_skin"  cx="-6848.00" cy="-512.00" cz="256.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000046" /> 
+ <zone name="zone_281" spec="actor"  type="outofbulletbox"     skill="255"  cx="-3648.00" cy="1.00" cz="-416.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000046" /> 
+ <zone name="zone_282" spec="actor"  type="barrel"     skill="255"  cx="-3584.00" cy="1.00" cz="320.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000046" /> 
+ <zone name="zone_283" spec="actor"  type="barrel"     skill="255"  cx="-3520.00" cy="1.00" cz="416.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000046" /> 
+ <zone name="zone_284" spec="actor"  type="barrel"     skill="255"  cx="-3296.00" cy="1.00" cz="96.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000046" /> 
+ <zone name="zone_285" spec="actor"  type="barrel"     skill="255"  cx="-480.00" cy="1.00" cz="896.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000046" /> 
+ <zone name="zone_287" spec="actor"  type="bottle"     skill="255"  cx="736.00" cy="705.32" cz="2400.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000046" /> 
+ <zone name="zone_289" spec="actor"  type="barrel"     skill="255"  cx="800.00" cy="705.00" cz="2880.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000046" /> 
+ <zone name="zone_294" spec="actor"  type="outofbulletbox"     skill="255"  cx="-448.00" cy="105.00" cz="1152.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_295" spec="mover"  type="decowood"     skin="tile03"  cx="-384.00" cy="160.00" cz="544.00"  qx="0.000000" qy="-0.078456" qz="0.000000" qw="0.996918" /> 
+ <zone name="mover_296" spec="mover"  type="decowood"     skin="tile03"  cx="-256.00" cy="160.00" cz="544.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_297" spec="mover"  type="decowood"     skin="tile03"  cx="-128.00" cy="160.00" cz="544.00"  qx="0.000000" qy="0.000000" qz="-0.026176" qw="0.999657" /> 
+ <zone name="mover_298" spec="mover"  type="decowood"     skin="tile03"  cx="-576.00" cy="160.00" cz="544.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_299" spec="mover"  type="decowood"     skin="tile03"  hp="1"  cx="-704.00" cy="147.00" cz="544.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_300" spec="mover"  type="decowood"     skin="tile03"  hp="3"  cx="-832.00" cy="160.00" cz="544.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_301" spec="light"  type="spot"     rc="0.65" gc="0.34" bc="0.83"  rad="2112.00"  cx="-480.00" cy="548.66" cz="896.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_305" spec="actor"  type="boss"     skill="255"  cx="7004.00" cy="-2814.59" cz="-1076.00"  qx="0.000000" qy="-0.793399" qz="0.000000" qw="-0.608701" /> 
+ <zone name="zone_310" spec="light"  type="spot"     rc="0.29" gc="0.79" bc="0.09"  rad="800.00"  cx="5024.00" cy="-2266.34" cz="-1312.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_315" spec="actor"  type="barrel"     skill="255"  cx="4384.00" cy="-2815.00" cz="-736.00"  qx="0.000000" qy="-0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_316" spec="actor"  type="barrel"     skill="255"  cx="4832.00" cy="-2815.00" cz="-608.00"  qx="0.000000" qy="-0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_317" spec="actor"  type="barrel"     skill="255"  cx="4928.00" cy="-2815.00" cz="-736.00"  qx="0.000000" qy="-0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_318" spec="actor"  type="barrel"     skill="255"  cx="4992.00" cy="-2815.00" cz="-1984.00"  qx="0.000000" qy="-0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_319" spec="actor"  type="barrel"     skill="255"  cx="6144.00" cy="-2815.00" cz="-1024.00"  qx="0.000000" qy="-0.382673" qz="0.000000" qw="0.923884" /> 
+ <zone name="zone_320" spec="actor"  type="eye"     dtag="3000"  skill="255"  cx="5180.00" cy="-2528.00" cz="-1083.00"  qx="0.000000" qy="-0.707387" qz="0.000000" qw="-0.706826" /> 
+ <zone name="zone_331" spec="zone"  type="topwater"     cx="224.00" cy="-353.00" cz="-9184.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000"  x0="-1024.00" y0="-833.00" z0="-12288.00"  x1="1472.00" y1="141.00" z1="-6080.00" /> 
+ <zone name="zone_332" spec="light"  type="spot"     rc="0.18" gc="0.85" bc="0.56"  rad="3000.00"  cx="64.00" cy="640.00" cz="-10080.00"  qx="0.000000" qy="-0.706825" qz="0.000000" qw="0.707388" /> 
+ <zone name="mover_335" spec="mover"  type="decowood"     skin="tile03"  tag="600"  hp="1000"  armor="1000"  cx="608.00" cy="672.00" cz="-3872.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_336" spec="actor"  type="phone"     dtag="600"  skill="255"  value="330"  cx="416.00" cy="512.60" cz="-3888.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_340" spec="light"  type="spot"     rc="0.79" gc="0.45" bc="0.09"  rad="832.00"  cx="1264.00" cy="656.00" cz="-4352.00"  qx="0.000000" qy="-0.706825" qz="0.000000" qw="0.707388" /> 
+ <zone name="zone_341" spec="light"  type="spot"     rc="0.49" gc="0.83" bc="0.65"  rad="832.00"  cx="16.00" cy="505.65" cz="-5408.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_342" spec="light"  type="spot"     rc="0.81" gc="0.56" bc="0.31"  rad="2112.00"  cx="-80.00" cy="480.00" cz="-8720.00"  qx="0.000000" qy="-0.706825" qz="0.000000" qw="0.707388" /> 
+ <zone name="mover_343" spec="mover"  type="deco"     skin="tile16"  tag="650"  hp="1000"  armor="1000"  cx="-2016.00" cy="159.00" cz="-2944.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_344" spec="actor"  type="phone"     dtag="650"  skill="255"  cx="-2160.00" cy="65.60" cz="-2944.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_345" spec="light"  type="spot"     rc="0.49" gc="0.59" bc="0.83"  rad="2112.00"  cx="-2544.00" cy="378.65" cz="-3232.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_346" spec="light"  type="spot"     rc="0.82" gc="0.83" bc="0.34"  rad="832.00"  cx="-1824.00" cy="1018.65" cz="-4368.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_347" spec="light"  type="spot"     rc="0.82" gc="0.83" bc="0.34"  rad="832.00"  cx="-1712.00" cy="602.65" cz="-11568.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_348" spec="light"  type="spot"     rc="0.85" gc="0.70" bc="0.18"  rad="832.00"  cx="-1744.00" cy="186.65" cz="-9792.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_349" spec="light"  type="spot"     rc="0.58" gc="0.49" bc="0.83"  rad="832.00"  cx="-1712.00" cy="250.65" cz="-7904.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_350" spec="light"  type="spot"     rc="0.53" gc="0.83" bc="0.49"  rad="832.00"  cx="-1744.00" cy="725.11" cz="-6160.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_351" spec="actor"  type="phone"     dtag="680"  skill="255"  value="350"  cx="32.00" cy="320.60" cz="-7488.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_352" spec="mover"  type="destpathvator_trig"     skin="tile16"  tag="680"  speed="0.50"  cx="-16.00" cy="367.00" cz="-8048.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_365" spec="actor"  type="slime"     skill="255"  cx="-304.00" cy="256.00" cz="-5504.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_366" spec="actor"  type="slime"     skill="255"  cx="240.00" cy="256.00" cz="-5168.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_367" spec="actor"  type="baci"     skill="255"  cx="-208.00" cy="560.00" cz="-8480.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000398" /> 
+ <zone name="zone_369" spec="actor"  type="eye"     dtag="1300"  skill="255"  cx="165.00" cy="368.00" cz="-1715.00"  qx="0.000000" qy="-0.707388" qz="0.000000" qw="-0.706825" /> 
+ <zone name="zone_370" spec="actor"  type="eye"     dtag="1300"  skill="255"  cx="165.00" cy="368.00" cz="-1427.00"  qx="0.000000" qy="-0.707388" qz="0.000000" qw="-0.706825" /> 
+ <zone name="mover_371" spec="mover"  type="deco"     skin="tile16"  tag="1305"  hp="10000"  armor="10000"  cx="32.00" cy="128.00" cz="-1568.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_372" spec="mover"  type="decowood"     skin="tile03"  tag="650"  hp="10000"  armor="10000"  cx="80.00" cy="368.00" cz="-1712.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_373" spec="mover"  type="decowood"     skin="tile03"  tag="500"  hp="10000"  armor="10000"  cx="80.00" cy="368.00" cz="-1424.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_374" spec="actor"  type="trigcounter"     tag="1300"  dtag="1305"  skill="255"  cx="-112.00" cy="151.56" cz="-1600.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_375" spec="light"  type="spot"     rc="0.52" gc="0.39" bc="0.21"  rad="2112.00"  cx="-64.00" cy="677.66" cz="-6880.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_378" spec="actor"  type="outofbulletbox"     skill="255"  cx="384.00" cy="256.00" cz="-5696.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_379" spec="actor"  type="baci"     skill="255"  cx="-2624.00" cy="412.47" cz="-3136.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_380" spec="actor"  type="bottle"     skill="255"  cx="-2016.00" cy="897.32" cz="-4288.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_381" spec="actor"  type="bottle"     skill="255"  cx="-2112.00" cy="897.32" cz="-4288.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_382" spec="actor"  type="bulletbox"     skill="255"  cx="-1920.00" cy="897.00" cz="-4320.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_383" spec="actor"  type="bulletbox"     skill="255"  cx="-2016.00" cy="897.00" cz="-4416.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_384" spec="actor"  type="bulletbox"     skill="255"  cx="-2112.00" cy="897.00" cz="-4416.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_385" spec="actor"  type="biter"     skill="255"  cx="-1760.00" cy="136.00" cz="-8352.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_386" spec="actor"  type="biter"     skill="255"  cx="-2240.00" cy="904.00" cz="-4416.00"  qx="0.000000" qy="-0.707090" qz="0.000000" qw="0.707123" /> 
+ <zone name="zone_391" spec="zone"  type="vis"     cx="-256.00" cy="-193.00" cz="6976.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000"  x0="-1152.00" y0="-513.00" z0="5568.00"  x1="704.00" y1="255.00" z1="8384.00" /> 
+ <zone name="zone_392" spec="zone"  type="vis"     cx="-160.00" cy="863.00" cz="3424.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000"  x0="-1824.00" y0="-513.00" z0="1408.00"  x1="1824.00" y1="2239.00" z1="5440.00" /> 
+ <zone name="zone_393" spec="zone"  type="vis"     cx="384.00" cy="-513.00" cz="5408.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000"  x0="-384.00" y0="-833.00" z0="4736.00"  x1="1152.00" y1="-193.00" z1="6080.00" /> 
+ <zone name="zone_394" spec="zone"  type="vis"     cx="-1440.00" cy="1343.00" cz="-1920.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000"  x0="-3936.00" y0="-513.00" z0="-4416.00"  x1="1696.00" y1="3199.00" z1="3328.00" /> 
+ <zone name="zone_395" spec="zone"  type="vis"     cx="5888.00" cy="-2625.00" cz="-1888.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000"  x0="3264.00" y0="-3073.00" z0="-3840.00"  x1="7552.00" y1="-1217.00" z1="64.00" /> 
+ <zone name="zone_396" spec="zone"  type="vis"     cx="2624.00" cy="-834.00" cz="-1440.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000"  x0="64.00" y0="-1730.00" z0="-2240.00"  x1="4480.00" y1="62.00" z1="-640.00" /> 
+ <zone name="zone_397" spec="zone"  type="vis"     cx="10112.00" cy="-1026.00" cz="-160.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000"  x0="8960.00" y0="-3074.00" z0="-832.00"  x1="11264.00" y1="510.00" z1="512.00" /> 
+ <zone name="zone_398" spec="zone"  type="vis"     cx="8608.00" cy="-2717.00" cz="-288.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000"  x0="7456.00" y0="-3197.00" z0="-1824.00"  x1="9280.00" y1="-2237.00" z1="320.00" /> 
+ <zone name="zone_399" spec="zone"  type="vis"     cx="-512.00" cy="-96.00" cz="-9152.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000"  x0="-3392.00" y0="-1600.00" z0="-12608.00"  x1="2368.00" y1="1408.00" z1="-5952.00" /> 
+ <zone name="zone_400" spec="zone"  type="vis"     cx="288.00" cy="320.00" cz="-4864.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000"  x0="-704.00" y0="-320.00" z0="-6144.00"  x1="1504.00" y1="960.00" z1="-3584.00" /> 
+ <zone name="zone_401" spec="zone"  type="vis"     cx="-2208.00" cy="672.00" cz="-5728.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000"  x0="-3072.00" y0="64.00" z0="-7232.00"  x1="-1344.00" y1="1280.00" z1="-4224.00" /> 
+ <zone name="zone_402" spec="zone"  type="vis"     cx="-5768.00" cy="-193.00" cz="-1188.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000"  x0="-8552.00" y0="-769.00" z0="-3204.00"  x1="-2984.00" y1="1087.00" z1="828.00" /> 
+ <zone name="zone_403" spec="light"  type="spot"     rc="0.18" gc="0.73" bc="0.85"  rad="3000.00"  cx="64.00" cy="416.00" cz="-11488.00"  qx="0.000000" qy="-0.706825" qz="0.000000" qw="0.707388" /> 
+ <zone name="zone_404" spec="actor"  type="bottle"     skill="255"  cx="-640.00" cy="225.32" cz="-11264.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_405" spec="actor"  type="bottle"     skill="255"  cx="-640.00" cy="225.32" cz="-11328.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_407" spec="actor"  type="bulletbox"     skill="255"  cx="-352.00" cy="225.00" cz="-11680.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_408" spec="actor"  type="bulletbox"     skill="255"  cx="-352.00" cy="225.00" cz="-11616.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_409" spec="actor"  type="bulletbox"     skill="255"  cx="192.00" cy="1.00" cz="3200.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_412" spec="actor"  type="barrel"     skill="255"  cx="256.00" cy="1.00" cz="-512.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_413" spec="actor"  type="barrel"     skill="255"  cx="320.00" cy="1.00" cz="-384.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_414" spec="actor"  type="barrel"     skill="255"  cx="128.00" cy="105.00" cz="-512.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_415" spec="actor"  type="bulletbox"     skill="255"  cx="160.00" cy="1.00" cz="-928.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_416" spec="actor"  type="bulletbox"     skill="255"  cx="160.00" cy="1.00" cz="-832.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_417" spec="actor"  type="bottle"     skill="255"  cx="384.00" cy="1.32" cz="-832.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_418" spec="actor"  type="slime"     skill="255"  cx="160.00" cy="512.00" cz="-3840.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_419" spec="actor"  type="bottle"     skill="255"  cx="-2880.00" cy="1.32" cz="-2496.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_420" spec="actor"  type="bulletbox"     skill="255"  cx="-2752.00" cy="1.00" cz="-2496.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_421" spec="actor"  type="bulletbox"     skill="255"  cx="-2848.00" cy="1.00" cz="-928.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_422" spec="actor"  type="barrel"     skill="255"  cx="-2720.00" cy="1.00" cz="-960.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_423" spec="actor"  type="barrel"     skill="255"  cx="-2816.00" cy="1.00" cz="-768.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_426" spec="mover"  type="decowood"     skin="tree_skin"  cx="-1536.00" cy="0.00" cz="0.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_428" spec="mover"  type="decowood"     skin="tree_skin"  cx="-591.45" cy="0.00" cz="-2827.86"  qx="0.000000" qy="-0.608744" qz="0.000000" qw="0.793367" /> 
+ <zone name="mover_430" spec="mover"  type="decowood"     skin="tree_skin"  cx="80.00" cy="0.00" cz="-2512.00"  qx="0.000000" qy="0.707088" qz="0.000000" qw="0.707126" /> 
+ <zone name="zone_432" spec="actor"  type="barrel"     skill="255"  cx="128.00" cy="1.00" cz="-2176.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_433" spec="actor"  type="barrel"     skill="255"  cx="224.00" cy="2.00" cz="-2368.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_434" spec="actor"  type="bulletbox"     skill="255"  cx="448.00" cy="1.00" cz="-2112.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_435" spec="actor"  type="bottle"     skill="255"  cx="352.00" cy="1.32" cz="-2144.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_436" spec="mover"  type="deco"     skin="tile16"  tag="500"  hp="1000"  armor="1000"  cx="-7296.00" cy="-449.00" cz="-1056.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_438" spec="actor"  type="bottle"     skill="255"  cx="-7616.00" cy="-510.68" cz="-1920.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_439" spec="actor"  type="barrel"     skill="255"  cx="-7616.00" cy="-511.00" cz="-1824.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_440" spec="actor"  type="barrel"     skill="255"  cx="-7232.00" cy="-511.00" cz="-1824.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_441" spec="actor"  type="barrel"     skill="255"  cx="-7008.00" cy="-511.00" cz="-1472.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_444" spec="mover"  type="decowood"     skin="tile03"  hp="1"  cx="124.00" cy="147.00" cz="-260.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_445" spec="mover"  type="decowood"     skin="tile03"  hp="1"  cx="265.00" cy="147.00" cz="-261.00"  qx="0.000000" qy="0.000000" qz="-0.026176" qw="0.999657" /> 
+ <zone name="mover_446" spec="mover"  type="decowood"     skin="tile03"  hp="1"  cx="418.00" cy="147.00" cz="-261.00"  qx="0.000000" qy="0.000000" qz="0.061046" qw="0.998135" /> 
+ <zone name="mover_447" spec="mover"  type="decowood"     skin="tile30"  hp="1"  cx="0.00" cy="367.00" cz="-5856.00"  qx="0.000000" qy="0.000000" qz="0.061046" qw="0.998135" /> 
+ <zone name="mover_448" spec="mover"  type="decowood"     skin="tile30"  hp="1"  cx="0.00" cy="486.00" cz="-5856.00"  qx="0.000000" qy="0.000000" qz="-0.069754" qw="0.997564" /> 
+ <zone name="zone_460" spec="actor"  type="baci"     skill="255"  cx="-96.00" cy="-611.53" cz="-9472.00"  qx="0.000000" qy="-0.923902" qz="0.000000" qw="-0.382630" /> 
+ <zone name="zone_461" spec="actor"  type="slime"     skill="255"  cx="-1728.00" cy="481.00" cz="-10816.00"  qx="0.000000" qy="-0.923902" qz="0.000000" qw="-0.382630" /> 
+ <zone name="zone_468" spec="actor"  type="slime"     skill="255"  cx="-32.00" cy="256.00" cz="-6944.00"  qx="0.000000" qy="-0.382758" qz="0.000000" qw="-0.923849" /> 
+ <zone name="zone_469" spec="actor"  type="slime"     skill="255"  cx="-160.00" cy="256.00" cz="-6592.00"  qx="0.000000" qy="-0.382758" qz="0.000000" qw="-0.923849" /> 
+ <zone name="mover_472" spec="mover"  type="decowood"     skin="tile03"  hp="1"  cx="-2193.00" cy="147.00" cz="-1668.00"  qx="0.000000" qy="-0.069754" qz="0.000000" qw="0.997564" /> 
+ <zone name="mover_473" spec="mover"  type="decowood"     skin="tile03"  hp="1"  cx="-2085.00" cy="147.00" cz="-1598.00"  qx="-0.189170" qy="0.128124" qz="-0.024904" qw="0.973231" /> 
+ <zone name="zone_474" spec="actor"  type="biter"     skill="255"  cx="-2752.00" cy="8.00" cz="-1888.00"  qx="0.000000" qy="-0.707090" qz="0.000000" qw="0.707123" /> 
+ <zone name="zone_475" spec="actor"  type="biter"     skill="255"  cx="1248.00" cy="520.00" cz="-4608.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000046" /> 
+ <zone name="zone_477" spec="actor"  type="bottle"     skill="255"  cx="-2208.00" cy="922.80" cz="-3968.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000046" /> 
+ <zone name="zone_478" spec="actor"  type="bulletbox"     skill="255"  cx="-2336.00" cy="968.75" cz="-4000.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000046" /> 
+ <zone name="zone_479" spec="actor"  type="bulletbox"     skill="255"  cx="-1152.00" cy="705.00" cz="3168.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000046" /> 
+ <zone name="zone_480" spec="actor"  type="bulletbox"     skill="255"  cx="-1088.00" cy="705.00" cz="3232.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000046" /> 
+ <zone name="zone_484" spec="actor"  type="biter"     skill="255"  cx="0.00" cy="1764.98" cz="992.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_485" spec="actor"  type="biter"     skill="255"  cx="-768.00" cy="1723.92" cz="896.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_486" spec="actor"  type="outofbulletbox"     skill="255"  cx="64.00" cy="1.00" cz="-3264.00"  qx="0.000000" qy="0.707090" qz="0.000000" qw="0.707123" /> 
+ <zone name="zone_487" spec="actor"  type="outofbulletbox"     skill="255"  cx="1216.00" cy="513.00" cz="-3872.00"  qx="0.000000" qy="0.707090" qz="0.000000" qw="0.707123" /> 
+ <zone name="zone_488" spec="actor"  type="outofbulletbox"     skill="255"  cx="-288.00" cy="320.00" cz="-7200.00"  qx="0.000000" qy="0.707090" qz="0.000000" qw="0.707123" /> 
+ <zone name="zone_489" spec="actor"  type="baci"     skill="255"  cx="-7360.00" cy="-163.53" cz="-1408.00"  qx="0.000000" qy="0.707090" qz="0.000000" qw="0.707123" /> 
+ <zone name="zone_490" spec="actor"  type="baci"     skill="255"  cx="-358.00" cy="-670.53" cz="-10936.00"  qx="0.000000" qy="0.707090" qz="0.000000" qw="0.707123" /> 
+ <zone name="zone_493" spec="actor"  type="barrel"     skill="255"  cx="64.00" cy="-831.00" cz="-11552.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_494" spec="actor"  type="barrel"     skill="255"  cx="-416.00" cy="-831.00" cz="-11072.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_495" spec="actor"  type="bottle"     skill="255"  cx="-192.00" cy="-726.68" cz="-11264.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_496" spec="actor"  type="bottle"     skill="255"  cx="-288.00" cy="-542.44" cz="-9568.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_497" spec="actor"  type="bottle"     skill="255"  cx="448.00" cy="-830.68" cz="-8320.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_498" spec="actor"  type="bulletbox"     skill="255"  cx="352.00" cy="-831.00" cz="-8416.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_499" spec="actor"  type="bulletbox"     skill="255"  cx="-96.00" cy="-831.00" cz="-10368.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_500" spec="mover"  type="deco"     skin="tile16"  tag="4500"  hp="1000"  armor="1000"  cx="-896.00" cy="351.00" cz="-11488.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_501" spec="actor"  type="phone"     dtag="4500"  skill="255"  cx="-736.00" cy="225.60" cz="-11488.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_509" spec="actor"  type="bottle"     skill="255"  cx="7200.00" cy="-2814.68" cz="-1984.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_510" spec="actor"  type="bottle"     skill="255"  cx="7296.00" cy="-2814.68" cz="-1984.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_511" spec="actor"  type="bulletbox"     skill="255"  cx="7232.00" cy="-2815.00" cz="-1888.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_513" spec="light"  type="spot"     rc="0.34" gc="0.83" bc="0.45"  rad="576.00"  cx="1152.00" cy="-293.63" cz="-1568.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_514" spec="actor"  type="bottle"     skill="255"  cx="5504.00" cy="-2814.68" cz="-288.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_515" spec="actor"  type="bulletbox"     skill="255"  cx="5376.00" cy="-2815.00" cz="-288.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_516" spec="actor"  type="bottle"     skill="255"  cx="5472.00" cy="-2814.68" cz="-2656.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_517" spec="actor"  type="bottle"     skill="255"  cx="5440.00" cy="-2814.68" cz="-2560.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_518" spec="actor"  type="bulletbox"     skill="255"  cx="5344.00" cy="-2815.00" cz="-2624.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_519" spec="actor"  type="quakegen"     tag="105"  skill="255"  cx="6624.00" cy="-2751.00" cz="-1248.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_521" spec="actor"  type="bottle"     skill="255"  cx="416.00" cy="68.91" cz="-6784.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_522" spec="actor"  type="outofbulletbox"     skill="255"  cx="-384.00" cy="229.05" cz="-6240.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_523" spec="actor"  type="bulletbox"     skill="255"  cx="-352.00" cy="93.24" cz="-6688.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_524" spec="actor"  type="bulletbox"     skill="255"  cx="-448.00" cy="62.92" cz="-6784.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_525" spec="actor"  type="bottle"     skill="255"  cx="128.00" cy="47.26" cz="-6848.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_526" spec="actor"  type="baci"     skill="255"  cx="-416.00" cy="316.47" cz="-11488.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_528" spec="mover"  type="vator"     skin="tile07"  cx="352.00" cy="-721.00" cz="-832.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_534" spec="mover"  type="decowood"     skin="tile03"  tag="903"  hp="9900"  armor="9000"  cx="-1088.00" cy="1151.00" cz="544.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_535" spec="actor"  type="phone"     dtag="903"  skill="255"  cx="-1088.00" cy="1025.60" cz="704.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_536" spec="light"  type="spot"     rc="0.52" gc="0.83" bc="0.34"  rad="1024.00"  cx="-1088.00" cy="1178.65" cz="1152.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_537" spec="light"  type="spot"     rc="0.52" gc="0.83" bc="0.34"  rad="1024.00"  cx="-1920.00" cy="1114.65" cz="1184.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_538" spec="actor"  type="bottle"     skill="255"  cx="-1632.00" cy="1025.32" cz="1120.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_539" spec="actor"  type="bottle"     skill="255"  cx="-1472.00" cy="1025.32" cz="1088.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_540" spec="actor"  type="bulletbox"     skill="255"  cx="-1760.00" cy="1025.00" cz="1120.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_541" spec="actor"  type="bulletbox"     skill="255"  cx="-1344.00" cy="1025.00" cz="1120.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_542" spec="mover"  type="decowood"     skin="tile03"  tag="903"  hp="9000"  armor="9000"  cx="-288.00" cy="1856.00" cz="608.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_543" spec="actor"  type="biter"     skill="255"  cx="-384.00" cy="1758.99" cz="960.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_544" spec="actor"  type="biter"     skill="255"  cx="-608.00" cy="1807.64" cz="1088.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_545" spec="mover"  type="decowood"     skin="tile03"  tag="903"  hp="10000"  armor="10000"  cx="80.00" cy="368.00" cz="-1552.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_546" spec="actor"  type="eye"     dtag="1300"  skill="255"  cx="165.00" cy="368.00" cz="-1573.00"  qx="0.000000" qy="-0.707388" qz="0.000000" qw="-0.706825" /> 
+ <zone name="mover_547" spec="mover"  type="deco"     skin="tile01"  tag="650"  hp="6000"  armor="6000"  cx="557.00" cy="191.00" cz="-3104.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_548" spec="actor"  type="slime"     skill="255"  cx="736.00" cy="1.00" cz="-3328.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_549" spec="actor"  type="slime"     skill="255"  cx="896.00" cy="1.00" cz="-3200.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_550" spec="actor"  type="slime"     skill="255"  cx="704.00" cy="1.00" cz="-3104.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_551" spec="actor"  type="slime"     skill="255"  cx="864.00" cy="1.00" cz="-2976.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_552" spec="actor"  type="slime"     skill="255"  cx="704.00" cy="1.00" cz="-2880.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_553" spec="actor"  type="slime"     skill="255"  cx="864.00" cy="1.00" cz="-2816.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_554" spec="mover"  type="deco"     skin="tile01"  tag="500"  hp="1000"  armor="10000"  cx="-3168.00" cy="1087.00" cz="-1568.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_555" spec="actor"  type="baci"     skill="255"  cx="-3392.00" cy="924.47" cz="-1952.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_556" spec="actor"  type="baci"     skill="255"  cx="-3424.00" cy="924.47" cz="-1248.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_557" spec="actor"  type="baci"     skill="255"  cx="-3392.00" cy="924.47" cz="-1536.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_558" spec="actor"  type="eye"     dtag="3000"  skill="255"  cx="5376.00" cy="-2560.00" cz="-1856.00"  qx="0.000000" qy="-0.706825" qz="0.000000" qw="0.707388" /> 
+ <zone name="zone_559" spec="actor"  type="eye"     dtag="3000"  skill="255"  cx="5376.00" cy="-2560.00" cz="-1088.00"  qx="0.000000" qy="-0.706825" qz="0.000000" qw="0.707388" /> 
+ <zone name="mover_560" spec="mover"  type="pathvator_backforth"     skin="tile08"  cx="5403.00" cy="-2528.00" cz="-1088.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="mover_561" spec="mover"  type="pathvator_backforth"     skin="tile08"  cx="5403.00" cy="-2528.00" cz="-1856.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_573" spec="actor"  type="eye"     dtag="3000"  skill="255"  cx="6496.00" cy="-2368.00" cz="-608.00"  qx="0.000000" qy="0.000398" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_574" spec="actor"  type="eye"     dtag="3000"  skill="255"  cx="6528.00" cy="-2432.00" cz="-2112.00"  qx="0.000000" qy="-1.000000" qz="0.000000" qw="0.000398" /> 
+ <zone name="zone_575" spec="actor"  type="eye"     dtag="3000"  skill="255"  cx="5152.00" cy="-2560.00" cz="-1856.00"  qx="0.000000" qy="-0.707388" qz="0.000000" qw="-0.706825" /> 
+ <zone name="zone_576" spec="light"  type="spot"     rc="0.85" gc="0.70" bc="0.18"  rad="1600.00"  cx="-832.00" cy="154.65" cz="2624.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_577" spec="actor"  type="bottle"     skill="255"  cx="112.00" cy="161.32" cz="-9856.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_578" spec="actor"  type="bottle"     skill="255"  cx="160.00" cy="161.32" cz="-9792.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_579" spec="actor"  type="fakestart"     skill="255"  cx="208.00" cy="257.00" cz="-9872.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_581" spec="actor"  type="bottle"     skill="255"  cx="-3520.00" cy="833.32" cz="-1392.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_582" spec="actor"  type="bottle"     skill="255"  cx="-3520.00" cy="833.32" cz="-1744.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_583" spec="actor"  type="bottle"     skill="255"  cx="912.00" cy="1.32" cz="-3392.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+</vecsurf> 

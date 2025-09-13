@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<vecsurf>
+  <mesh skin="meschess" spec="none"  start="0" num="28"  x0="-512.00" y0="-320.00" z0="-3072.00"  x1="512.00" y1="512.00" z1="512.00"  />
+  <mesh skin="meschess" spec="none"  start="28" num="10"  x0="10.98" y0="-321.00" z0="-2037.02"  x1="373.02" y1="-1.00" z1="-1674.98"  />
+</vecsurf>

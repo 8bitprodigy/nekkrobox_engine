@@ -1,0 +1,17 @@
+
+
+ICONBACK 0.5 0.3 0.3
+
+ADDACT start
+
+ADDACT fakestart
+
+ADDACT trigcounter 
+ADDACT trigcounter_silent 
+
+
+
+ADDLIGHT spot
+ADDLIGHT dir
+
+ICONBACK 0.5 0.5 0.8

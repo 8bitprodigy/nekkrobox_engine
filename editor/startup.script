@@ -1,0 +1,25 @@
+
+rem EXPORTDIR "../wdhe08_gunbox6hg/data/map/"
+rem EXPORTDIR "../wdhe23_cleanboxhg/data/map/"
+EXPORTDIR "../data/map/"
+
+rem LOADTILEDIR cleantile
+rem LOADMESHDIR cleanmesh
+
+LOADMESHDIR globm
+
+
+LOADTILEDIR "../data/mapskin/"
+LOADMESHDIR necromesh
+
+xxSETTILE 1013
+xxSETTILE 9
+xxSETTILE 250
+
+xxSETTILE 249
+
+
+RUNSPEED 13.5
+RUNSPEED 10.5
+CAMHEIGHT 141.0
+

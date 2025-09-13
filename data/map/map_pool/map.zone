@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vecsurf> 
+ <zone name="zone_1" spec="actor"  type="start"     skill="255"  cx="0.00" cy="96.00" cz="256.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_2" spec="light"  type="spot"     rc="1.00" gc="1.00" bc="1.00"  rad="1024.00"  cx="0.00" cy="384.00" cz="0.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000" /> 
+ <zone name="zone_3" spec="zone"  type="topwater"     cx="-32.00" cy="-257.00" cz="-1024.00"  qx="0.000000" qy="0.000000" qz="0.000000" qw="1.000000"  x0="-640.00" y0="-385.00" z0="-1664.00"  x1="576.00" y1="-65.00" z1="-384.00" /> 
+</vecsurf> 

@@ -1,0 +1,87 @@
+
+
+default keys 
+
+WASD         Move 
+Mouse        Aim 
+Left click   Fire
+Right click  Zoom 
+R            Jump
+Q            Reload
+E            Use
+F or C       Crouch
+Shift        Run  
+  
+F6           quick open Save Menu 
+F9           quick open Load Menu 
+
+F12          Screenshot
+  
+------------------------------
+
+Remember
+you can 
+SAVE and LOAD anytime
+
+
+
+
+------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Cheats
+
+press ~  (or 0 on eu keyboard) .. (whatever is above tab and below esc)
+to open console 
+
+type in these commands 
+
+BEE       super health 
+GUTHOOD   extra ammo
+END       watch ending
+
+
+
+
+
+

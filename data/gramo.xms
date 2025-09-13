@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<texture width="1024" height="1024" name="gramo.png">
+  <image  x="149" y="249" width="133" height="240" name="gramo0" offx="57" offy="13" ow="256" oh="256" />
+  <image  x="288" y="249" width="130" height="240" name="gramo1" offx="57" offy="13" ow="256" oh="256" />
+  <image  x="288" y="495" width="130" height="240" name="gramo10" offx="58" offy="13" ow="256" oh="256" />
+  <image  x="149" y="495" width="133" height="240" name="gramo11" offx="58" offy="13" ow="256" oh="256" />
+  <image  x="582" y="3" width="136" height="240" name="gramo12" offx="58" offy="13" ow="256" oh="256" />
+  <image  x="294" y="3" width="138" height="240" name="gramo13" offx="58" offy="13" ow="256" oh="256" />
+  <image  x="3" y="3" width="140" height="240" name="gramo14" offx="58" offy="13" ow="256" oh="256" />
+  <image  x="3" y="249" width="140" height="240" name="gramo15" offx="58" offy="13" ow="256" oh="256" />
+  <image  x="3" y="495" width="140" height="240" name="gramo16" offx="58" offy="13" ow="256" oh="256" />
+  <image  x="149" y="3" width="139" height="240" name="gramo17" offx="58" offy="13" ow="256" oh="256" />
+  <image  x="438" y="3" width="138" height="240" name="gramo18" offx="58" offy="13" ow="256" oh="256" />
+  <image  x="724" y="3" width="135" height="240" name="gramo19" offx="58" offy="13" ow="256" oh="256" />
+  <image  x="424" y="249" width="127" height="240" name="gramo2" offx="57" offy="13" ow="256" oh="256" />
+  <image  x="557" y="249" width="127" height="240" name="gramo3" offx="57" offy="13" ow="256" oh="256" />
+  <image  x="823" y="249" width="126" height="240" name="gramo4" offx="58" offy="13" ow="256" oh="256" />
+  <image  x="424" y="495" width="126" height="240" name="gramo5" offx="58" offy="13" ow="256" oh="256" />
+  <image  x="556" y="495" width="126" height="240" name="gramo6" offx="58" offy="13" ow="256" oh="256" />
+  <image  x="688" y="495" width="126" height="240" name="gramo7" offx="58" offy="13" ow="256" oh="256" />
+  <image  x="820" y="495" width="126" height="240" name="gramo8" offx="58" offy="13" ow="256" oh="256" />
+  <image  x="690" y="249" width="127" height="240" name="gramo9" offx="58" offy="13" ow="256" oh="256" />
+</texture>

@@ -1,0 +1,61 @@
+
+Nekkrobox
+The Long Distance Call of Chutulu (sic)
+
+
+
+Engine
+Code
+Story 
+3D Models
+Testing
+Design
+Etc.
+by Mutantleg 
+
+
+
+
+Music 
+
+lights out  by memoraphile
+https://www.youtube.com/watch?v=u6jePapeHeI
+(which was free on gamedevmarket https://www.gamedevmarket.net/asset/lights-out/)
+
+Industrial Chasm  by timbeek.com 
+(part of the Royalty Free Music Pack which was also free on gamedevmarket 
+https://www.gamedevmarket.net/asset/royalty-free-music-pack/
+
+You Know What I Mean by Al Bernard
+(which is in the Public Domain)
+https://freemusicarchive.org/music/Al_Bernard/Antique_Phonograph_Music_Program_01172012/Al_Bernard_-_10_-_You_Know_What_I_Mean
+
+
+
+Special thanks goes to blackpawn.com
+
+ for sharing his incredible lightmap uv packing algorithm with the world 
+
+ (and which saved me and others from much frustration )
+
+
+Special thanks goes to the owner and users of these websites
+whose free assets made this game possible:
+ 
+ https://texture.ninja/
+ 
+ https://www.textures.com/
+ 
+ https://www.publicdomainpictures.net/
+
+ https://freesound.org/
+
+
+
+ ----------------------------------------------------------------------------
+ 
+ created for the Bad Lovecraft Games jam on itch.io
+ https://itch.io/jam/bad-lovecraft-games
+ 
+ 2020 March 
+ 
